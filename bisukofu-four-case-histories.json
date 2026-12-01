@@ -2,8 +2,8 @@
   "title": "西醫毘私格弗先生治驗四條（京都大學富士川文庫 RB00003668）",
   "creator": "Chu, Chen-Yu",
   "orcid": "https://orcid.org/0009-0003-9738-6914",
-  "doi": "10.5281/zenodo.24733444",
-  "version": "0.1.0",
+  "doi": "10.5281/zenodo.24733508",
+  "version": "0.1.1",
   "historical_author": "毘私格弗（Bisukofu，底本音寫）；大石良英譯",
   "historical_editor": null,
   "publication_date": "2026-12-02",
@@ -229,28 +229,24 @@
             {
               "id": "L05",
               "kind": "heading",
-              "text": "子宮□腫",
+              "text": "子宮嫩腫",
               "marks": [],
               "uncertainties": [
                 {
-                  "after": 2,
-                  "reason": "原圖缺損或草體筆畫未定"
-                },
-                {
                   "after": null,
-                  "reason": "腫の前の草字は未確定。"
+                  "reason": "第三字を嫩と仮読。p0006L、p0008L の篇題にも同じ草字。"
                 }
               ]
             },
             {
               "id": "L06",
               "kind": "kana-body",
-              "text": "夫□六四年一婦人アリ平素強壯月事期ヲ誤ラス適宜ニ煩",
+              "text": "千八百六四年一婦人アリ平素強壯月事期ヲ誤ラス適宜ニ煩",
               "marks": [],
               "uncertainties": [
                 {
-                  "after": 1,
-                  "reason": "原圖缺損或草體筆畫未定"
+                  "after": null,
+                  "reason": "年の前は六四と続く。数値を補わない。"
                 }
               ]
             },
@@ -1661,12 +1657,16 @@
             {
               "id": "L01",
               "kind": "heading",
-              "text": "真肺嫩虧",
+              "text": "真肺嫩□",
               "marks": [],
               "uncertainties": [
                 {
+                  "after": 3,
+                  "reason": "原圖缺損或草體筆畫未定"
+                },
+                {
                   "after": null,
-                  "reason": "題「嫩虧」の草字は疑読。"
+                  "reason": "「嫩」は仮読、次字は病垂に見えるが未確定。"
                 }
               ]
             },
@@ -1680,7 +1680,7 @@
             {
               "id": "L03",
               "kind": "kana-body",
-              "text": "三歳ノ時肺嫩衝ヲ患フ伝ヘリ茲今三月十四日フルコートヘート",
+              "text": "三歳ノ時肺嫩□ヲ患フ伝ヘリ茲今三月十四日フルコートヘート",
               "marks": [
                 {
                   "after": 28,
@@ -1691,7 +1691,12 @@
                   "ink": "black"
                 }
               ],
-              "uncertainties": []
+              "uncertainties": [
+                {
+                  "after": 6,
+                  "reason": "原圖缺損或草體筆畫未定"
+                }
+              ]
             },
             {
               "id": "L04",
