@@ -1,0 +1,4359 @@
+{
+  "title": "西醫毘私格弗先生治驗四條（京都大學富士川文庫 RB00003668）",
+  "creator": "Chu, Chen-Yu",
+  "orcid": "https://orcid.org/0009-0003-9738-6914",
+  "doi": "10.5281/zenodo.24733444",
+  "version": "0.1.0",
+  "historical_author": "毘私格弗（Bisukofu，底本音寫）；大石良英譯",
+  "historical_editor": null,
+  "publication_date": "2026-12-02",
+  "source": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00003668",
+  "source_sha256": "af6235e1dc9396e6fef6e9e62d9278affca51a1ef640473d12a025fcc5b409eb",
+  "coverage": {
+    "frames": 16,
+    "frames_per_volume": {
+      "1": 16
+    },
+    "status": "AI-assisted image review",
+    "restricted_columns": [
+      "p0004-L15",
+      "p0005-R01",
+      "p0005-R05",
+      "p0005-R06",
+      "p0005-R08",
+      "p0005-R09",
+      "p0005-R11",
+      "p0005-R12",
+      "p0005-L05",
+      "p0005-L06",
+      "p0005-L07",
+      "p0005-L08",
+      "p0006-R02",
+      "p0006-R07",
+      "p0006-R08",
+      "p0006-R10",
+      "p0006-L01",
+      "p0006-L02",
+      "p0006-L03",
+      "p0007-R04",
+      "p0007-R05",
+      "p0007-R06",
+      "p0007-R07",
+      "p0007-R12",
+      "p0007-L01",
+      "p0007-L02",
+      "p0007-L08",
+      "p0007-L09",
+      "p0008-R02",
+      "p0008-R03",
+      "p0008-R06",
+      "p0008-R09",
+      "p0008-R10",
+      "p0009-R02",
+      "p0009-L07",
+      "p0010-R04",
+      "p0011-L12",
+      "p0012-L01",
+      "p0012-L11",
+      "p0013-R06",
+      "p0013-L10",
+      "p0014-R03",
+      "p0014-R08",
+      "p0014-R09",
+      "p0014-L02",
+      "p0014-L03",
+      "p0014-L09",
+      "p0015-R03"
+    ]
+  },
+  "pages": [
+    {
+      "frame": 1,
+      "volume": 1,
+      "image_sha256": "81a35fb250d7f844a4fb1a20ebfc909c0c81b0ef40fbd26e963b3ab0c3c54028",
+      "canvas_id": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00003668/canvas/p1",
+      "status": "image-reviewed",
+      "method": "direct-image-review",
+      "sides": [
+        {
+          "side": "F",
+          "role": "front-cover",
+          "lines": [
+            {
+              "id": "F01",
+              "kind": "heading",
+              "text": "西醫毘私格弗先生治驗四條",
+              "marks": [],
+              "uncertainties": []
+            }
+          ],
+          "observations": [
+            "閉じた藍色帙の題簽。右下に別紙の剝落、字形は採らない。"
+          ]
+        }
+      ],
+      "limitations": []
+    },
+    {
+      "frame": 2,
+      "volume": 1,
+      "image_sha256": "4fb32f7599616e7cdbd30cb0cddada5fbb8b413f9e24cacf27b785818cea1693",
+      "canvas_id": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00003668/canvas/p2",
+      "status": "image-reviewed",
+      "method": "direct-image-review",
+      "sides": [
+        {
+          "side": "R",
+          "role": "front-cover",
+          "lines": [],
+          "observations": [
+            "開いた帙の外側右面は無字。"
+          ]
+        },
+        {
+          "side": "L",
+          "role": "front-cover",
+          "lines": [
+            {
+              "id": "L01",
+              "kind": "heading",
+              "text": "西醫毘私格弗先生治驗四條",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L02",
+              "kind": "library-mark",
+              "text": "西醫毘私格弗先生治驗四條一冊",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L03",
+              "kind": "library-mark",
+              "text": "富士川本チ10",
+              "marks": [],
+              "uncertainties": []
+            }
+          ],
+          "observations": [
+            "左面大題簽、中央折り目の小題簽と棚番号を区別する。"
+          ]
+        }
+      ],
+      "limitations": []
+    },
+    {
+      "frame": 3,
+      "volume": 1,
+      "image_sha256": "6ac35dfde70d65c6e6f3319a9e02a3c62b379635a27a818c72d225c322646b2c",
+      "canvas_id": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00003668/canvas/p3",
+      "status": "image-reviewed",
+      "method": "direct-image-review",
+      "sides": [
+        {
+          "side": "F",
+          "role": "front-cover",
+          "lines": [
+            {
+              "id": "F01",
+              "kind": "heading",
+              "text": "西醫毘私格弗先生治驗四條",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "F02",
+              "kind": "library-mark",
+              "text": "富士川本チ10",
+              "marks": [],
+              "uncertainties": []
+            }
+          ],
+          "observations": [
+            "原冊表紙と棚番号札。枠外に破れと紙の汚れ。"
+          ]
+        }
+      ],
+      "limitations": []
+    },
+    {
+      "frame": 4,
+      "volume": 1,
+      "image_sha256": "c6fa1e13e2282ce1a73ed9128fca71688f64952a4d41d0d467e894fa2f4fe6ce",
+      "canvas_id": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00003668/canvas/p4",
+      "status": "image-reviewed",
+      "method": "direct-image-review",
+      "sides": [
+        {
+          "side": "R",
+          "role": "flyleaf",
+          "lines": [],
+          "observations": [
+            "表紙内側の罫、正文なし。"
+          ]
+        },
+        {
+          "side": "L",
+          "role": "text",
+          "lines": [
+            {
+              "id": "L01",
+              "kind": "library-mark",
+              "text": "186052",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L02",
+              "kind": "library-mark",
+              "text": "大正7.3.31",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L03",
+              "kind": "stamp",
+              "text": "富士川游寄贈",
+              "marks": [],
+              "uncertainties": [],
+              "ink": "red"
+            },
+            {
+              "id": "L04",
+              "kind": "heading",
+              "text": "西醫毘私格弗先生治驗四條",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L05",
+              "kind": "heading",
+              "text": "子宮□腫",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": 2,
+                  "reason": "原圖缺損或草體筆畫未定"
+                },
+                {
+                  "after": null,
+                  "reason": "腫の前の草字は未確定。"
+                }
+              ]
+            },
+            {
+              "id": "L06",
+              "kind": "kana-body",
+              "text": "夫□六四年一婦人アリ平素強壯月事期ヲ誤ラス適宜ニ煩",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": 1,
+                  "reason": "原圖缺損或草體筆畫未定"
+                }
+              ]
+            },
+            {
+              "id": "L07",
+              "kind": "kana-body",
+              "text": "通七月初躰勢スルコト劇シ因テ自ラビールヲ飮ミ翌二日偶惡",
+              "marks": [
+                {
+                  "after": 23,
+                  "kind": "small-note",
+                  "form": "シテ云",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "L08",
+              "kind": "kana-body",
+              "text": "寒發勢シ胸中物アリ上ニ衝撞スルカ如ク小腹痛アリテ且ツ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L09",
+              "kind": "kana-body",
+              "text": "脊留シ便秘ス於是治ヲ医ニ乞フ医之ヲ治スルモ効ナ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L10",
+              "kind": "kana-body",
+              "text": "シ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L11",
+              "kind": "kana-body",
+              "text": "七月十日キリニキユニ来リ治ヲ求ム之ヲ診スルニ頭胸",
+              "marks": [
+                {
+                  "after": 4,
+                  "kind": "small-note",
+                  "form": "病亦",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 4,
+                  "kind": "small-note",
+                  "form": "十日",
+                  "position": "left",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "L12",
+              "kind": "kana-body",
+              "text": "平常ニ異ナルコト尠クナシ然レト煩悶安カラス腹膨脹シテ痛小腹",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L13",
+              "kind": "kana-body",
+              "text": "尤モ甚シ医手ヲ以之按セントスルニ痛ミ近クヘカラス且ツ入□",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": 27,
+                  "reason": "原圖缺損或草體筆畫未定"
+                }
+              ]
+            },
+            {
+              "id": "L14",
+              "kind": "kana-body",
+              "text": "骨ニ掣痛シ股ヲ牽引ス大便スル寸ハ直腸煩痛甚タ劇",
+              "marks": [
+                {
+                  "after": 23,
+                  "kind": "small-note",
+                  "form": "髀",
+                  "position": "below",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "L15",
+              "kind": "kana-body",
+              "text": "シ小便ノ意用頻促ナリ〔略錄〕宮口前面下底ニ向",
+              "marks": [],
+              "uncertainties": [],
+              "restricted": {
+                "offset": 10,
+                "marker": "〔略錄〕",
+                "reason": "歷史材料的操作細節局部節略"
+              }
+            }
+          ],
+          "observations": [
+            "冒頭に書入・受入日付と朱印が重なる。大朱方印は正文と分離。門の内側などの受入値は原証拠に留める。"
+          ]
+        }
+      ],
+      "limitations": []
+    },
+    {
+      "frame": 5,
+      "volume": 1,
+      "image_sha256": "874780343e4d2d4c04d84b773ebb382c705a6636a05890a18ca4726ecff8290e",
+      "canvas_id": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00003668/canvas/p5",
+      "status": "image-reviewed",
+      "method": "direct-image-review",
+      "sides": [
+        {
+          "side": "R",
+          "role": "text",
+          "lines": [
+            {
+              "id": "R01",
+              "kind": "kana-body",
+              "text": "ニ〔略錄〕更ニ痛ミヲ覚ユルコトナシ次テ",
+              "marks": [],
+              "uncertainties": [],
+              "restricted": {
+                "offset": 1,
+                "marker": "〔略錄〕",
+                "reason": "歷史材料的操作細節局部節略"
+              }
+            },
+            {
+              "id": "R02",
+              "kind": "kana-body",
+              "text": "レハ宮ノ處側腸ト著位スル處結腫シテ疝アルコトヲ探リ得タリ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R03",
+              "kind": "kana-body",
+              "text": "水浮スルコト三度小水糊赤色ニシテ澄モ亦赫シ体勢スルコト甚シク",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R04",
+              "kind": "kana-body",
+              "text": "脈スルシテ緊實",
+              "marks": [
+                {
+                  "after": 3,
+                  "kind": "source-stop",
+                  "form": "墨圈",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 7,
+                  "kind": "small-note",
+                  "form": "スチルハ疾ト訳ス",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "R05",
+              "kind": "heading",
+              "text": "治法〔略錄〕",
+              "marks": [],
+              "uncertainties": [],
+              "restricted": {
+                "offset": 2,
+                "marker": "〔略錄〕",
+                "reason": "歷史材料的操作細節局部節略"
+              }
+            },
+            {
+              "id": "R06",
+              "kind": "kana-body",
+              "text": "〔略錄〕常飲サーレップ煎汁",
+              "marks": [],
+              "uncertainties": [],
+              "restricted": {
+                "offset": 0,
+                "marker": "〔略錄〕",
+                "reason": "歷史材料的操作細節局部節略"
+              }
+            },
+            {
+              "id": "R07",
+              "kind": "kana-body",
+              "text": "數藥左ノ方",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R08",
+              "kind": "kana-body",
+              "text": "〔略錄〕",
+              "marks": [],
+              "uncertainties": [],
+              "restricted": {
+                "offset": 0,
+                "marker": "〔略錄〕",
+                "reason": "歷史材料的操作細節局部節略"
+              }
+            },
+            {
+              "id": "R09",
+              "kind": "kana-body",
+              "text": "〔略錄〕",
+              "marks": [],
+              "uncertainties": [],
+              "restricted": {
+                "offset": 0,
+                "marker": "〔略錄〕",
+                "reason": "歷史材料的操作細節局部節略"
+              }
+            },
+            {
+              "id": "R10",
+              "kind": "kana-body",
+              "text": "夕方刺絡ノ後病者軽快ヲ覚ユ然レト小腹下部ノ痛猶且ツ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R11",
+              "kind": "kana-body",
+              "text": "減セス躰ヲ按スルモ痛ミ堪ヘ忍ブヘカラス因テ患處〔略錄〕",
+              "marks": [
+                {
+                  "after": 23,
+                  "kind": "small-note",
+                  "form": "小腹下部ニ",
+                  "position": "below",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": [],
+              "restricted": {
+                "offset": 23,
+                "marker": "〔略錄〕",
+                "reason": "歷史材料的操作細節局部節略"
+              }
+            },
+            {
+              "id": "R12",
+              "kind": "kana-body",
+              "text": "ケリ〔略錄〕",
+              "marks": [],
+              "uncertainties": [],
+              "restricted": {
+                "offset": 2,
+                "marker": "〔略錄〕",
+                "reason": "歷史材料的操作細節局部節略"
+              }
+            }
+          ],
+          "observations": [
+            "診察の続き、治法欄・夜の経過。細筆は同欄の文字に付す。具体的で危険な操作・分量のみ所在記録。"
+          ]
+        },
+        {
+          "side": "L",
+          "role": "text",
+          "lines": [
+            {
+              "id": "L01",
+              "kind": "kana-body",
+              "text": "夜不安不眠直腸煩痛依然タリ水浮スルコト八行",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L02",
+              "kind": "kana-body",
+              "text": "同十一日朝腹脹依然タリ而モ知覚鋭敏小腹下部",
+              "marks": [
+                {
+                  "after": 0,
+                  "kind": "source-stop",
+                  "form": "墨圈",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 4,
+                  "kind": "small-note",
+                  "form": "病亦",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 4,
+                  "kind": "small-note",
+                  "form": "十一日",
+                  "position": "left",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 17,
+                  "kind": "small-note",
+                  "form": "腹ノ表神経",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "L03",
+              "kind": "kana-body",
+              "text": "按スルニ疼減シ小便赤色澄滓ヲ排泄ス小便ノ意用",
+              "marks": [
+                {
+                  "after": 13,
+                  "kind": "small-note",
+                  "form": "澄色ヲ関リ",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "L04",
+              "kind": "kana-body",
+              "text": "頻ナルコト前ノ如シ脈緊シテ實數ナルコト昨日ノ如キニハアラス",
+              "marks": [
+                {
+                  "after": 14,
+                  "kind": "source-stop",
+                  "form": "墨圈",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "L05",
+              "kind": "heading",
+              "text": "治法〔略錄〕",
+              "marks": [],
+              "uncertainties": [],
+              "restricted": {
+                "offset": 2,
+                "marker": "〔略錄〕",
+                "reason": "歷史材料的操作細節局部節略"
+              }
+            },
+            {
+              "id": "L06",
+              "kind": "kana-body",
+              "text": "〔略錄〕",
+              "marks": [],
+              "uncertainties": [],
+              "restricted": {
+                "offset": 0,
+                "marker": "〔略錄〕",
+                "reason": "歷史材料的操作細節局部節略"
+              }
+            },
+            {
+              "id": "L07",
+              "kind": "kana-body",
+              "text": "〔略錄〕",
+              "marks": [],
+              "uncertainties": [],
+              "restricted": {
+                "offset": 0,
+                "marker": "〔略錄〕",
+                "reason": "歷史材料的操作細節局部節略"
+              }
+            },
+            {
+              "id": "L08",
+              "kind": "kana-body",
+              "text": "十二日〔略錄〕去テ後ノ出血",
+              "marks": [
+                {
+                  "after": 0,
+                  "kind": "source-stop",
+                  "form": "墨圈",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 3,
+                  "kind": "small-note",
+                  "form": "病亦",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 3,
+                  "kind": "small-note",
+                  "form": "十三日",
+                  "position": "left",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": [],
+              "restricted": {
+                "offset": 3,
+                "marker": "〔略錄〕",
+                "reason": "歷史材料的操作細節局部節略"
+              }
+            },
+            {
+              "id": "L09",
+              "kind": "kana-body",
+              "text": "多クシテ小腹ノ下部疼著シク減却シ夜穩眠ス",
+              "marks": [
+                {
+                  "after": 20,
+                  "kind": "small-note",
+                  "form": "夜□十三日",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "L10",
+              "kind": "kana-body",
+              "text": "然レト少シ咳嗽シテ痰ニ血絲ヲ帯ヒテ喀出ス胸中留ニテ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L11",
+              "kind": "kana-body",
+              "text": "病患尢コトナシ小水黄色ニシテ淡澄アリ脈ハ適宜ニ數シテ",
+              "marks": [
+                {
+                  "after": 26,
+                  "kind": "small-note",
+                  "form": "今ノ病態ニ適宜ノ",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "L12",
+              "kind": "kana-body",
+              "text": "數ヲ云フレイニアラス",
+              "marks": [],
+              "uncertainties": []
+            }
+          ],
+          "observations": [
+            "各日を墨空圈で区断。右側と左側の小字は見かけ位置のまま付す。"
+          ]
+        }
+      ],
+      "limitations": []
+    },
+    {
+      "frame": 6,
+      "volume": 1,
+      "image_sha256": "b4b4c19a2a676cf9b922778e988bd2796ac0344eab1725f34a0827c591a3e1ea",
+      "canvas_id": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00003668/canvas/p6",
+      "status": "image-reviewed",
+      "method": "direct-image-review",
+      "sides": [
+        {
+          "side": "R",
+          "role": "text",
+          "lines": [
+            {
+              "id": "R01",
+              "kind": "margin-note",
+              "text": "若寔",
+              "marks": [
+                {
+                  "after": 2,
+                  "kind": "small-note",
+                  "form": "○",
+                  "position": "below",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "R02",
+              "kind": "heading",
+              "text": "治法〔略錄〕以下七月十九日ニ至ルマデ諸症漸次ニ",
+              "marks": [],
+              "uncertainties": [],
+              "restricted": {
+                "offset": 2,
+                "marker": "〔略錄〕",
+                "reason": "歷史材料的操作細節局部節略"
+              }
+            },
+            {
+              "id": "R03",
+              "kind": "kana-body",
+              "text": "愈ルニ似タリ故藥方轉移セス小腹下部痛次第ニ退ク之ヲ按スル",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R04",
+              "kind": "kana-body",
+              "text": "モ痛ミ耐忍シ易シ然レド小腹ノ腫尚猶存セリ常通ノ振",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R05",
+              "kind": "kana-body",
+              "text": "痛及小水ノ頻ナル意用モ漸次ニ減少ス大便煩利シ小便痛",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R06",
+              "kind": "kana-body",
+              "text": "澄ヲ排泄シ出ス脈ノ運動勢候ヲアラハスコトナシ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R07",
+              "kind": "heading",
+              "text": "治法〔略錄〕",
+              "marks": [],
+              "uncertainties": [],
+              "restricted": {
+                "offset": 2,
+                "marker": "〔略錄〕",
+                "reason": "歷史材料的操作細節局部節略"
+              }
+            },
+            {
+              "id": "R08",
+              "kind": "kana-body",
+              "text": "外用〔略錄〕",
+              "marks": [],
+              "uncertainties": [],
+              "restricted": {
+                "offset": 2,
+                "marker": "〔略錄〕",
+                "reason": "歷史材料的操作細節局部節略"
+              }
+            },
+            {
+              "id": "R09",
+              "kind": "kana-body",
+              "text": "廿日夜安カラズ而メ胸ノ右側刺痛メ吸気スルコトツヨクシ",
+              "marks": [
+                {
+                  "after": 0,
+                  "kind": "source-stop",
+                  "form": "墨圈",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 2,
+                  "kind": "small-note",
+                  "form": "病亦",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 2,
+                  "kind": "small-note",
+                  "form": "二十日",
+                  "position": "left",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "R10",
+              "kind": "kana-body",
+              "text": "難シ患部〔略錄〕",
+              "marks": [
+                {
+                  "after": 4,
+                  "kind": "small-note",
+                  "form": "□",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": [],
+              "restricted": {
+                "offset": 4,
+                "marker": "〔略錄〕",
+                "reason": "歷史材料的操作細節局部節略"
+              }
+            },
+            {
+              "id": "R11",
+              "kind": "kana-body",
+              "text": "廿一日胸痛止ミ吸気シ易シ",
+              "marks": [
+                {
+                  "after": 0,
+                  "kind": "source-stop",
+                  "form": "墨圈",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 3,
+                  "kind": "small-note",
+                  "form": "病亦",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "R12",
+              "kind": "kana-body",
+              "text": "廿二日ヨリ廿五日迄胸腹ノ苦患退クシテ大便數通セズ",
+              "marks": [
+                {
+                  "after": 0,
+                  "kind": "source-stop",
+                  "form": "墨圈",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 3,
+                  "kind": "small-note",
+                  "form": "病亦",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "R13",
+              "kind": "annotation",
+              "text": "註言ハ一日ハ通シ一日ハ通セザルノ意ナリ",
+              "marks": [],
+              "uncertainties": []
+            }
+          ],
+          "observations": [
+            "上眉の墨注と章中の大墨圈を分ける。外用欄に欧字併記あり、危険操作と組み合わせた欄のため該当字位を省録。"
+          ]
+        },
+        {
+          "side": "L",
+          "role": "text",
+          "lines": [
+            {
+              "id": "L01",
+              "kind": "heading",
+              "text": "治法〔略錄〕",
+              "marks": [],
+              "uncertainties": [],
+              "restricted": {
+                "offset": 2,
+                "marker": "〔略錄〕",
+                "reason": "歷史材料的操作細節局部節略"
+              }
+            },
+            {
+              "id": "L02",
+              "kind": "kana-body",
+              "text": "〔略錄〕",
+              "marks": [],
+              "uncertainties": [],
+              "restricted": {
+                "offset": 0,
+                "marker": "〔略錄〕",
+                "reason": "歷史材料的操作細節局部節略"
+              }
+            },
+            {
+              "id": "L03",
+              "kind": "kana-body",
+              "text": "右〔略錄〕大便快通ス此方全快ノ期ニ至マデ連用セリ八月",
+              "marks": [],
+              "uncertainties": [],
+              "restricted": {
+                "offset": 1,
+                "marker": "〔略錄〕",
+                "reason": "歷史材料的操作細節局部節略"
+              }
+            },
+            {
+              "id": "L04",
+              "kind": "kana-body",
+              "text": "廿四日ニ至テ快愈ヲ得タリ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L05",
+              "kind": "heading",
+              "text": "子宮卵巣嫩腫",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "原筆「嫩」に見える。語を標準化しない。"
+                }
+              ]
+            },
+            {
+              "id": "L06",
+              "kind": "kana-body",
+              "text": "千八百十九年一婦人年十九歳体質健康娠孕シテ後他ノ疾患アル",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L07",
+              "kind": "kana-body",
+              "text": "コトナク期月ニ至テ男ヲ産シ娩後悪露下ルコト適宜ニメ児ニ乳",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L08",
+              "kind": "kana-body",
+              "text": "ヲ哺セシムルコト七日ニ至ル一日俄然トシテ戦慄悪寒シ發勢シ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L09",
+              "kind": "kana-body",
+              "text": "頭痛疼シ大渇ス諸症火速劇甚ナリ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L10",
+              "kind": "kana-body",
+              "text": "十一月三日ニキリニキユムニ来リ診ヲ乞フ此時顔面赤色",
+              "marks": [
+                {
+                  "after": 5,
+                  "kind": "small-note",
+                  "form": "病ノ第",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 5,
+                  "kind": "small-note",
+                  "form": "四日",
+                  "position": "left",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 12,
+                  "kind": "source-stop",
+                  "form": "墨圈",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "L11",
+              "kind": "kana-body",
+              "text": "眼中レーフエンデフニメ煩躁シ額鈍痛シ呼吸急迫シ咳嗽甚シ",
+              "marks": [
+                {
+                  "after": 9,
+                  "kind": "source-stop",
+                  "form": "墨圈",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "L12",
+              "kind": "kana-body",
+              "text": "クメ多ク痰ヲ喀出シ腹ノ下部及両个腹股合縫勢腫シテ真",
+              "marks": [],
+              "uncertainties": []
+            }
+          ],
+          "observations": [
+            "第一案末尾に続いて第二案の篇題。病日を割書で示す。"
+          ]
+        }
+      ],
+      "limitations": []
+    },
+    {
+      "frame": 7,
+      "volume": 1,
+      "image_sha256": "78af2cabef3aae73ba0b12c11a5f98683e47783fee34ba8a720de638e01e82c5",
+      "canvas_id": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00003668/canvas/p7",
+      "status": "image-reviewed",
+      "method": "direct-image-review",
+      "sides": [
+        {
+          "side": "R",
+          "role": "text",
+          "lines": [
+            {
+              "id": "R01",
+              "kind": "kana-body",
+              "text": "部ニ大ニ汗出ラ且ツ痛ミ右側ノ卵巣ニ於テ腫痛ヲ覚フ手",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R02",
+              "kind": "kana-body",
+              "text": "ニテ軽ク按スルモ疼甚シク大便秘シ小便濁ニメ沈是",
+              "marks": [
+                {
+                  "after": 22,
+                  "kind": "small-note",
+                  "form": "沈色",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 22,
+                  "kind": "small-note",
+                  "form": "アリ",
+                  "position": "below",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "R03",
+              "kind": "kana-body",
+              "text": "時ニ當リ悪露減少ニシテ粘稠ナリ脈ハ數實緊",
+              "marks": [
+                {
+                  "after": 18,
+                  "kind": "source-stop",
+                  "form": "墨圈",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 19,
+                  "kind": "source-stop",
+                  "form": "墨圈",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 20,
+                  "kind": "source-stop",
+                  "form": "墨圈",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "R04",
+              "kind": "heading",
+              "text": "治法〔略錄〕",
+              "marks": [],
+              "uncertainties": [],
+              "restricted": {
+                "offset": 2,
+                "marker": "〔略錄〕",
+                "reason": "歷史材料的操作細節局部節略"
+              }
+            },
+            {
+              "id": "R05",
+              "kind": "kana-body",
+              "text": "〔略錄〕",
+              "marks": [],
+              "uncertainties": [],
+              "restricted": {
+                "offset": 0,
+                "marker": "〔略錄〕",
+                "reason": "歷史材料的操作細節局部節略"
+              }
+            },
+            {
+              "id": "R06",
+              "kind": "kana-body",
+              "text": "内用〔略錄〕",
+              "marks": [],
+              "uncertainties": [],
+              "restricted": {
+                "offset": 2,
+                "marker": "〔略錄〕",
+                "reason": "歷史材料的操作細節局部節略"
+              }
+            },
+            {
+              "id": "R07",
+              "kind": "kana-body",
+              "text": "〔略錄〕",
+              "marks": [],
+              "uncertainties": [],
+              "restricted": {
+                "offset": 0,
+                "marker": "〔略錄〕",
+                "reason": "歷史材料的操作細節局部節略"
+              }
+            },
+            {
+              "id": "R08",
+              "kind": "kana-body",
+              "text": "夜咳嗽シ頭痛甚シフシテ眠ルコトヲ得ス",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R09",
+              "kind": "kana-body",
+              "text": "廿二日今朝胸中壓迫小腹下部勢シ且ツ脹痛シ手",
+              "marks": [
+                {
+                  "after": 0,
+                  "kind": "source-stop",
+                  "form": "墨圈",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 3,
+                  "kind": "small-note",
+                  "form": "病ノ第",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 3,
+                  "kind": "small-note",
+                  "form": "九日",
+                  "position": "left",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "R10",
+              "kind": "kana-body",
+              "text": "ニテ按スルニ痛耐ユベカラズ硬便一行小便赤色沈滓アツテ器底",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R11",
+              "kind": "kana-body",
+              "text": "ニ結成ス脈適宜ニ數ニメ緊實ナリ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R12",
+              "kind": "heading",
+              "text": "治法〔略錄〕",
+              "marks": [],
+              "uncertainties": [],
+              "restricted": {
+                "offset": 2,
+                "marker": "〔略錄〕",
+                "reason": "歷史材料的操作細節局部節略"
+              }
+            }
+          ],
+          "observations": [
+            "病日と排泄・疼痛の経過。治法直下にある危険性の具体的操作欄は位置記録。"
+          ]
+        },
+        {
+          "side": "L",
+          "role": "text",
+          "lines": [
+            {
+              "id": "L01",
+              "kind": "kana-body",
+              "text": "内用〔略錄〕",
+              "marks": [],
+              "uncertainties": [],
+              "restricted": {
+                "offset": 2,
+                "marker": "〔略錄〕",
+                "reason": "歷史材料的操作細節局部節略"
+              }
+            },
+            {
+              "id": "L02",
+              "kind": "kana-body",
+              "text": "右〔略錄〕",
+              "marks": [],
+              "uncertainties": [],
+              "restricted": {
+                "offset": 1,
+                "marker": "〔略錄〕",
+                "reason": "歷史材料的操作細節局部節略"
+              }
+            },
+            {
+              "id": "L03",
+              "kind": "kana-body",
+              "text": "廿三日前夜熟眠ス今朝病人静カナルガ如クニ見ヘ",
+              "marks": [
+                {
+                  "after": 0,
+                  "kind": "source-stop",
+                  "form": "墨圈",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 3,
+                  "kind": "small-note",
+                  "form": "病ノ第",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 3,
+                  "kind": "small-note",
+                  "form": "十日",
+                  "position": "left",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "L04",
+              "kind": "kana-body",
+              "text": "咳嗽軽ク而メ粘痰ヲ喀出スルコト猶依稀タリ呼吸安穩ニメ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L05",
+              "kind": "kana-body",
+              "text": "顔赤色ナラズ小腹ノ下部痛大ニ減却スレド但適宜ニ抑壓スル",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L06",
+              "kind": "kana-body",
+              "text": "ガ如キヲ覚フ然シテ右ノ卵巣ノ部猶甚ク痛アリ大便不通",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L07",
+              "kind": "kana-body",
+              "text": "小水中ニ糖漿ノ如キ沈アリ脈前日ノ如シ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L08",
+              "kind": "heading",
+              "text": "治法〔略錄〕",
+              "marks": [],
+              "uncertainties": [],
+              "restricted": {
+                "offset": 2,
+                "marker": "〔略錄〕",
+                "reason": "歷史材料的操作細節局部節略"
+              }
+            },
+            {
+              "id": "L09",
+              "kind": "kana-body",
+              "text": "〔略錄〕",
+              "marks": [],
+              "uncertainties": [],
+              "restricted": {
+                "offset": 0,
+                "marker": "〔略錄〕",
+                "reason": "歷史材料的操作細節局部節略"
+              }
+            },
+            {
+              "id": "L10",
+              "kind": "kana-body",
+              "text": "廿四日病状甚悪シキガ如ク前夜頻數動痛ヲ發シ今",
+              "marks": [
+                {
+                  "after": 0,
+                  "kind": "source-stop",
+                  "form": "墨圈",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 3,
+                  "kind": "small-note",
+                  "form": "病ノ第",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 3,
+                  "kind": "small-note",
+                  "form": "七日",
+                  "position": "left",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "小字の第七日は現形。"
+                }
+              ]
+            },
+            {
+              "id": "L11",
+              "kind": "kana-body",
+              "text": "朝右脇内ク食慾ヲ関キ咳嗽復劇發シ水浮スルコト二行此ノ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L12",
+              "kind": "margin-note",
+              "text": "再考",
+              "marks": [],
+              "uncertainties": []
+            }
+          ],
+          "observations": [
+            "別筆に見える上欄「再考」を本文直欄から分ける。"
+          ]
+        }
+      ],
+      "limitations": []
+    },
+    {
+      "frame": 8,
+      "volume": 1,
+      "image_sha256": "5be1e74f8e4ff884c5a6ac4e6ee8c8845e911f2bdbab2d6d12ec2271d82a97c6",
+      "canvas_id": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00003668/canvas/p8",
+      "status": "image-reviewed",
+      "method": "direct-image-review",
+      "sides": [
+        {
+          "side": "R",
+          "role": "text",
+          "lines": [
+            {
+              "id": "R01",
+              "kind": "kana-body",
+              "text": "如キ諸症ノ来ルハ患者ノ食餌ノ不良ナルヨリス",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R02",
+              "kind": "heading",
+              "text": "治法〔略錄〕",
+              "marks": [],
+              "uncertainties": [],
+              "restricted": {
+                "offset": 2,
+                "marker": "〔略錄〕",
+                "reason": "歷史材料的操作細節局部節略"
+              }
+            },
+            {
+              "id": "R03",
+              "kind": "kana-body",
+              "text": "〔略錄〕",
+              "marks": [],
+              "uncertainties": [],
+              "restricted": {
+                "offset": 0,
+                "marker": "〔略錄〕",
+                "reason": "歷史材料的操作細節局部節略"
+              }
+            },
+            {
+              "id": "R04",
+              "kind": "kana-body",
+              "text": "廿五日前夜多ク汗ヲ發シテ諸症復緩解シ前",
+              "marks": [
+                {
+                  "after": 0,
+                  "kind": "source-stop",
+                  "form": "墨圈",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 3,
+                  "kind": "small-note",
+                  "form": "病ノ第",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 3,
+                  "kind": "small-note",
+                  "form": "八日",
+                  "position": "left",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "R05",
+              "kind": "kana-body",
+              "text": "藥ノ外後方ヲ与フ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R06",
+              "kind": "kana-body",
+              "text": "〔略錄〕",
+              "marks": [],
+              "uncertainties": [],
+              "restricted": {
+                "offset": 0,
+                "marker": "〔略錄〕",
+                "reason": "歷史材料的操作細節局部節略"
+              }
+            },
+            {
+              "id": "R07",
+              "kind": "kana-body",
+              "text": "廿六日病佳境ニ向ユト小水状澄ヲ見ル大便通",
+              "marks": [
+                {
+                  "after": 0,
+                  "kind": "source-stop",
+                  "form": "墨圈",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 3,
+                  "kind": "small-note",
+                  "form": "病ノ第",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 3,
+                  "kind": "small-note",
+                  "form": "九日",
+                  "position": "left",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "R08",
+              "kind": "kana-body",
+              "text": "セズ諸痛ハ消散ス",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R09",
+              "kind": "heading",
+              "text": "治法〔略錄〕",
+              "marks": [],
+              "uncertainties": [],
+              "restricted": {
+                "offset": 2,
+                "marker": "〔略錄〕",
+                "reason": "歷史材料的操作細節局部節略"
+              }
+            },
+            {
+              "id": "R10",
+              "kind": "kana-body",
+              "text": "〔略錄〕",
+              "marks": [],
+              "uncertainties": [],
+              "restricted": {
+                "offset": 0,
+                "marker": "〔略錄〕",
+                "reason": "歷史材料的操作細節局部節略"
+              }
+            },
+            {
+              "id": "R11",
+              "kind": "kana-body",
+              "text": "廿七日廿八日逐次ニ諸症散解シテ快夜ス前夜",
+              "marks": [
+                {
+                  "after": 0,
+                  "kind": "source-stop",
+                  "form": "墨圈",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 20,
+                  "kind": "small-note",
+                  "form": "廿七日ノ夜カ",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "R12",
+              "kind": "kana-body",
+              "text": "大ニ汗ヲ發出ス爾後藥ヲ用ヒズ快愈ス十二月七日畢",
+              "marks": [],
+              "uncertainties": []
+            }
+          ],
+          "observations": [
+            "第二案末。病日・経過と後方の所在を分ける。"
+          ]
+        },
+        {
+          "side": "L",
+          "role": "text",
+          "lines": [
+            {
+              "id": "L01",
+              "kind": "heading",
+              "text": "真肺嫩虧",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "題「嫩虧」の草字は疑読。"
+                }
+              ]
+            },
+            {
+              "id": "L02",
+              "kind": "kana-body",
+              "text": "千八百十七年一ノ下婢アリ年廿六歳其質甚健固曩昔九",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L03",
+              "kind": "kana-body",
+              "text": "三歳ノ時肺嫩衝ヲ患フ伝ヘリ茲今三月十四日フルコートヘート",
+              "marks": [
+                {
+                  "after": 28,
+                  "kind": "source-stop",
+                  "form": "墨圈",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "L04",
+              "kind": "kana-body",
+              "text": "ノ後チ悪寒發勢スルコト一時頭痛煩躁全身急惰胸",
+              "marks": [
+                {
+                  "after": 13,
+                  "kind": "small-note",
+                  "form": "皇國ノ時法ヲ用ユ",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "L05",
+              "kind": "kana-body",
+              "text": "ノ左側抑壓セラルヽガ如ク覚フチ咳甚シク彼自擇煎末花",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L06",
+              "kind": "kana-body",
+              "text": "ヲ茶湯トナシ用ユ雖レド勢連綿トシテ解セズ胸痛咳逐次ニ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L07",
+              "kind": "kana-body",
+              "text": "劇シク是ニ於テ三月十八日キリニキュムニ来リテ請治",
+              "marks": [
+                {
+                  "after": 12,
+                  "kind": "small-note",
+                  "form": "即病ノ",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 12,
+                  "kind": "small-note",
+                  "form": "第四日",
+                  "position": "left",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 18,
+                  "kind": "source-stop",
+                  "form": "墨圈",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "L08",
+              "kind": "kana-body",
+              "text": "之ヲ診スルニ頭痛煩悶顔面勢シ反シククワツト脹ル眼",
+              "marks": [
+                {
+                  "after": 21,
+                  "kind": "source-stop",
+                  "form": "墨圈",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "L09",
+              "kind": "kana-body",
+              "text": "中レーフエンデヘ食慾ヲ失シ味苦ク大渇シ舌上潤沢ニメ",
+              "marks": [
+                {
+                  "after": 8,
+                  "kind": "source-stop",
+                  "form": "墨圈",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "L10",
+              "kind": "kana-body",
+              "text": "浄シ呼吸促迫左胸壓ガ如ク深ク吸スレハ抑壓セラルヽコ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L11",
+              "kind": "kana-body",
+              "text": "ト益甚シク連綿咳嗽シ血線ヲ帯ヒタル粘痰ヲ喀出シ肌",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L12",
+              "kind": "kana-body",
+              "text": "軟三日不大便小便モ亦通セズ肌勢甚シク脈ハゲレーキフヲル",
+              "marks": [],
+              "uncertainties": []
+            }
+          ],
+          "observations": [
+            "第三案の篇題・年号・主訴・診察記録。原刻枠右端から左折り目方向に読む。"
+          ]
+        }
+      ],
+      "limitations": []
+    },
+    {
+      "frame": 9,
+      "volume": 1,
+      "image_sha256": "a1822471ccc60e73df086820f85b396f9517e19a47b064808db8c5c377b19c06",
+      "canvas_id": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00003668/canvas/p9",
+      "status": "image-reviewed",
+      "method": "direct-image-review",
+      "sides": [
+        {
+          "side": "R",
+          "role": "text",
+          "lines": [
+            {
+              "id": "R01",
+              "kind": "kana-body",
+              "text": "ミフ適宜ニ數度□",
+              "marks": [
+                {
+                  "after": 2,
+                  "kind": "source-stop",
+                  "form": "墨圈",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": [
+                {
+                  "after": 7,
+                  "reason": "原圖缺損或草體筆畫未定"
+                },
+                {
+                  "after": null,
+                  "reason": "「度」或「年」，欄尾墨形未定"
+                }
+              ]
+            },
+            {
+              "id": "R02",
+              "kind": "kana-body",
+              "text": "治法左手ノ〔略錄〕匈上緩和糊膏",
+              "marks": [
+                {
+                  "after": 2,
+                  "kind": "emphasis",
+                  "form": "治法下方連欄圈線",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 9,
+                  "kind": "source-stop",
+                  "form": "墨斜點",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "「匈」為底本形近胸"
+                }
+              ],
+              "restricted": {
+                "offset": 5,
+                "marker": "〔略錄〕",
+                "reason": "歷史材料的操作細節局部節略"
+              }
+            },
+            {
+              "id": "R03",
+              "kind": "kana-body",
+              "text": "緩和灌腸",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R04",
+              "kind": "kana-body",
+              "text": "內用常飲",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R05",
+              "kind": "kana-body",
+              "text": "十九日前夜穩靜然レ𪜈頭痛自若タリ耳鳴呼吸多",
+              "marks": [
+                {
+                  "after": 0,
+                  "kind": "marginal-note",
+                  "form": "再考",
+                  "position": "above",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 0,
+                  "kind": "source-circle",
+                  "form": "原刻墨圈",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 3,
+                  "kind": "small-note",
+                  "form": "病ノ第",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 3,
+                  "kind": "small-note",
+                  "form": "五日",
+                  "position": "left",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "R06",
+              "kind": "kana-body",
+              "text": "クハ安シ深ク吸スルト咳スルコトナシ痰ヲ喀出スルコト少ク血線ヲ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R07",
+              "kind": "kana-body",
+              "text": "帶ルコトモ亦止ム硬便通シ小便降色器底滓アリ薄キ雲ノ",
+              "marks": [
+                {
+                  "after": 15,
+                  "kind": "small-note",
+                  "form": "スアカシ",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "小字「スアカシ」首筆有疑"
+                }
+              ]
+            },
+            {
+              "id": "R08",
+              "kind": "kana-body",
+              "text": "如キモノ浮游ス脉ハ疾實ニシテ少シク緊血ハ嫩衝膜ヲ結ス",
+              "marks": [
+                {
+                  "after": 26,
+                  "kind": "emphasis",
+                  "form": "廷",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "R09",
+              "kind": "kana-body",
+              "text": "",
+              "marks": [
+                {
+                  "after": 0,
+                  "kind": "small-note",
+                  "form": "克按スルニ此ニ血質ヲ詳示スル所以未タ詳ナラス葢前日ノ數去リ緊ノカラ",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 0,
+                  "kind": "small-note",
+                  "form": "モ減テス是ニ由テ血ノ色相ヲ以テ嫩衝ノ減スル意ヲ示スナラン",
+                  "position": "left",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "兩原細行照錄，「克」「嫩衝」疑讀"
+                }
+              ]
+            },
+            {
+              "id": "R10",
+              "kind": "kana-body",
+              "text": "廿日前夜甚安シ然レ𪜈今朝ハ耳鳴昨日ヨリモ甚シ眼",
+              "marks": [
+                {
+                  "after": 0,
+                  "kind": "source-circle",
+                  "form": "原刻墨圈",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 2,
+                  "kind": "small-note",
+                  "form": "病ノ第",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 2,
+                  "kind": "small-note",
+                  "form": "六日",
+                  "position": "left",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "R11",
+              "kind": "kana-body",
+              "text": "ノ內膜少ク赤色舌上潤沢ニシテ內胎アリ渇枕甚シ呼吸全ク不利",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "「胎」「枕」筆形待查"
+                }
+              ]
+            }
+          ],
+          "observations": [
+            "上眉「再考」為頁上獨立墨註，十九、廿日下兩行小字標病日，觀察與治法分欄。"
+          ]
+        },
+        {
+          "side": "L",
+          "role": "text",
+          "lines": [
+            {
+              "id": "L01",
+              "kind": "kana-body",
+              "text": "乾咳シ痰少クシテ血線ヲ見ズ小便降色滓薄キ雲ノ如シ脉疾",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L02",
+              "kind": "kana-body",
+              "text": "ヨンドルトリュツク緊狀ノ如シ",
+              "marks": [
+                {
+                  "after": 9,
+                  "kind": "source-stop",
+                  "form": "墨圈",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "外來音節保留"
+                }
+              ]
+            },
+            {
+              "id": "L03",
+              "kind": "kana-body",
+              "text": "治法過兒託亞煎汁六十四戔",
+              "marks": [
+                {
+                  "after": 2,
+                  "kind": "emphasis",
+                  "form": "治法下方圈線",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "「過兒託亞」待考"
+                }
+              ]
+            },
+            {
+              "id": "L04",
+              "kind": "kana-body",
+              "text": "緩和糊膏ヲ勢力メ行フ",
+              "marks": [
+                {
+                  "after": 10,
+                  "kind": "emphasis",
+                  "form": "廷",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 10,
+                  "kind": "small-note",
+                  "form": "按スルニ此膏ヲ匈上ニ布上スルヲ數々",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 10,
+                  "kind": "small-note",
+                  "form": "更換メ勢力ヲ用ルコトヲ云ナラン",
+                  "position": "left",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "注首「按」有疑"
+                }
+              ]
+            },
+            {
+              "id": "L05",
+              "kind": "kana-body",
+              "text": "夕方頭痛劇シク大渴呼吸困難匈上重量シテ胸肋骨ニ及フ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L06",
+              "kind": "kana-body",
+              "text": "深ク吸スレハ愈益甚シ肌熱シ乾燥ス脉疾實緊",
+              "marks": [
+                {
+                  "after": 20,
+                  "kind": "source-stop",
+                  "form": "墨斜點",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "L07",
+              "kind": "kana-body",
+              "text": "治法刺絡〔略錄〕余ハ前方ニ依ル",
+              "marks": [
+                {
+                  "after": 2,
+                  "kind": "emphasis",
+                  "form": "治法下方圈線",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": [],
+              "restricted": {
+                "offset": 4,
+                "marker": "〔略錄〕",
+                "reason": "歷史材料的操作細節局部節略"
+              }
+            },
+            {
+              "id": "L08",
+              "kind": "kana-body",
+              "text": "廿一日刺絡後輕快ヲ覺フ夜安シ頭痛却テ少シ",
+              "marks": [
+                {
+                  "after": 0,
+                  "kind": "source-circle",
+                  "form": "原刻墨圈",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 3,
+                  "kind": "small-note",
+                  "form": "病ノ第",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 3,
+                  "kind": "small-note",
+                  "form": "七日",
+                  "position": "left",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 12,
+                  "kind": "small-note",
+                  "form": "廿日ノ",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 12,
+                  "kind": "small-note",
+                  "form": "夜",
+                  "position": "left",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "抄上「夜」旁「廿日ノ夜」"
+                }
+              ]
+            },
+            {
+              "id": "L09",
+              "kind": "kana-body",
+              "text": "呼吸シ易シ軟痰粘稠小水雲ノ如キモノヲ帶フ脉尚實",
+              "marks": [
+                {
+                  "after": 12,
+                  "kind": "small-note",
+                  "form": "尿膜",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 12,
+                  "kind": "small-note",
+                  "form": "ヲ云フ",
+                  "position": "left",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "L10",
+              "kind": "kana-body",
+              "text": "ナリ而又緊止ム刺絡ノ血中ニ水泡狀ノブルードクーヘンヲ生ズ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L11",
+              "kind": "kana-body",
+              "text": "",
+              "marks": [
+                {
+                  "after": 0,
+                  "kind": "emphasis",
+                  "form": "廷",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 0,
+                  "kind": "small-note",
+                  "form": "據スルニ水泡狀トハ刺絡ノ血ヨリ出ル水ノ血ノ爲メニ包藏セラルヽヨリ生スル",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 0,
+                  "kind": "small-note",
+                  "form": "所ノ泡ヲ云フ",
+                  "position": "left",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            }
+          ],
+          "observations": [
+            "同日病例綿續。末欄雙行解釋原稿音譯，不把原有旁註併入主文。刺絡治法的操作量按原欄局部省錄。"
+          ]
+        }
+      ],
+      "limitations": [
+        "高風險處置的細節於原欄局部節略。"
+      ]
+    },
+    {
+      "frame": 10,
+      "volume": 1,
+      "image_sha256": "2fd051bd17354283dd0612511b62a97e910218109eb9fe1fe8b7afa096595d46",
+      "canvas_id": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00003668/canvas/p10",
+      "status": "image-reviewed",
+      "method": "direct-image-review",
+      "sides": [
+        {
+          "side": "R",
+          "role": "text",
+          "lines": [
+            {
+              "id": "R01",
+              "kind": "kana-body",
+              "text": "廿二日吸呼スレハ壓抑セラルコト未タ全ク止マス麤痰",
+              "marks": [
+                {
+                  "after": 0,
+                  "kind": "source-circle",
+                  "form": "原刻墨圈",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 3,
+                  "kind": "small-note",
+                  "form": "病ノ八日",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "R02",
+              "kind": "kana-body",
+              "text": "多ク出テ大便順調小便赤色雲ノ如キ膜稠アリ脉實疾",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R03",
+              "kind": "kana-body",
+              "text": "ニシテ緩",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R04",
+              "kind": "kana-body",
+              "text": "治法〔略錄〕",
+              "marks": [
+                {
+                  "after": 2,
+                  "kind": "emphasis",
+                  "form": "治法下方圈線",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 6,
+                  "kind": "emphasis",
+                  "form": "廷",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 6,
+                  "kind": "small-note",
+                  "form": "兩胛骨間ヲ云",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": [],
+              "restricted": {
+                "offset": 2,
+                "marker": "〔略錄〕",
+                "reason": "歷史材料的操作細節局部節略"
+              }
+            },
+            {
+              "id": "R05",
+              "kind": "kana-body",
+              "text": "廿三日前夜發汗ス小水濁リ且ツ粘稠ノ滓渣",
+              "marks": [
+                {
+                  "after": 0,
+                  "kind": "source-circle",
+                  "form": "原刻墨圈",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 3,
+                  "kind": "small-note",
+                  "form": "病ノ九日",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "R06",
+              "kind": "kana-body",
+              "text": "アリ呼吸安ク大便少シク硬ク",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R07",
+              "kind": "kana-body",
+              "text": "治法",
+              "marks": [
+                {
+                  "after": 0,
+                  "kind": "marginal-note",
+                  "form": "再考",
+                  "position": "above",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 2,
+                  "kind": "emphasis",
+                  "form": "治法下方圈線",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "R08",
+              "kind": "kana-body",
+              "text": "廿四日病婦大ニ輕快ス多ク麤痰ヲ喀出シ呼吸全ク",
+              "marks": [
+                {
+                  "after": 0,
+                  "kind": "source-circle",
+                  "form": "原刻墨圈",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 3,
+                  "kind": "small-note",
+                  "form": "病ノ十日",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "R09",
+              "kind": "kana-body",
+              "text": "安穩脉ニ變候ナシ小便黃色一日一日ヨリ快復シ痰ヨリスル",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R10",
+              "kind": "kana-body",
+              "text": "排泄ハ三月廿七日ニ至ルマテ連々タリ而シテ咳嗽匈痛消散セリ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R11",
+              "kind": "kana-body",
+              "text": "廿九日彼婢全快シテ歸家セリ",
+              "marks": [
+                {
+                  "after": 0,
+                  "kind": "source-circle",
+                  "form": "原刻墨圈",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "R12",
+              "kind": "kana-body",
+              "text": "此病ハ人ノ多ク患フル症ト同シ所ノ肺嫩衝ナリ",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "「嫩衝」疑西詞對譯"
+                }
+              ]
+            }
+          ],
+          "observations": [
+            "上眉「再考」墨註。日期原空圈；本面寫病婦恢復與歸家。"
+          ]
+        },
+        {
+          "side": "L",
+          "role": "text",
+          "lines": [
+            {
+              "id": "L01",
+              "kind": "heading",
+              "text": "肺嫩衝兼經久咳下利",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "中二字保留原寫候選"
+                }
+              ]
+            },
+            {
+              "id": "L02",
+              "kind": "kana-body",
+              "text": "一男子年三十五稟賦健康粘液質ナリ曩患瘧ノ後",
+              "marks": [
+                {
+                  "after": 17,
+                  "kind": "small-note",
+                  "form": "廿日重墨",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "「曩」次有墨塗改"
+                }
+              ]
+            },
+            {
+              "id": "L03",
+              "kind": "kana-body",
+              "text": "十九歳ニ至ルマテハ強健ナリ今年嫩衝瘻ヲ患ヘテ四十九日",
+              "marks": [
+                {
+                  "after": 15,
+                  "kind": "small-note",
+                  "form": "十九歳ノ",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 15,
+                  "kind": "small-note",
+                  "form": "時ヲ云フカ",
+                  "position": "left",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "「瘻」疑「瘍」"
+                }
+              ]
+            },
+            {
+              "id": "L04",
+              "kind": "kana-body",
+              "text": "ニシテ愈ユ此男三十一歳ノ時カハレリーニ於テ六八日ノ間歇發熱ヲ",
+              "marks": [
+                {
+                  "after": 18,
+                  "kind": "small-note",
+                  "form": "側線",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "音譯候選；「六」疑「廿」"
+                }
+              ]
+            },
+            {
+              "id": "L05",
+              "kind": "kana-body",
+              "text": "ヲ患フ而シテ間歇止テ後ツヨキ意識ノ感動ヲ受ク自ラ云ク其",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L06",
+              "kind": "kana-body",
+              "text": "感動ノ劇シキヤ終ニ胸病ヲ發セリ因テミリタイレノ病院",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L07",
+              "kind": "kana-body",
+              "text": "ニテ數度ノ刺絡ヲ施シ廿四日ニシテ治シタリト爾後四年以來",
+              "marks": [
+                {
+                  "after": 27,
+                  "kind": "source-stop",
+                  "form": "墨斜點",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "L08",
+              "kind": "kana-body",
+              "text": "匈痛スルコト屢ナリ就中吸烟或ハ冷飲スルハ匈痛ヲ發シ",
+              "marks": [
+                {
+                  "after": 25,
+                  "kind": "emphasis",
+                  "form": "廷",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "L09",
+              "kind": "kana-body",
+              "text": "然レ𪜈千八百九一年ノ四月九日ニ至ル迄",
+              "marks": [
+                {
+                  "after": 0,
+                  "kind": "small-note",
+                  "form": "此男咳嗽ト痰喀トハ固有ノ病症",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "頁中獨立小字同在此位"
+                }
+              ]
+            },
+            {
+              "id": "L10",
+              "kind": "kana-body",
+              "text": "強壯ナリ此時千八百九一年彼ハポリチーゲーナーレニテアンブツ",
+              "marks": [
+                {
+                  "after": 6,
+                  "kind": "small-note",
+                  "form": "此時ハ",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 6,
+                  "kind": "small-note",
+                  "form": "ノ時ヲ時",
+                  "position": "left",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "細註磨損，並保留外來片假名"
+                }
+              ]
+            },
+            {
+              "id": "L11",
+              "kind": "kana-body",
+              "text": "ベーシフヘーゲンニ於テ勤メ甚タ努力メ体勢ス其",
+              "marks": [
+                {
+                  "after": 8,
+                  "kind": "source-stop",
+                  "form": "墨圈",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 8,
+                  "kind": "small-note",
+                  "form": "勤ノコトカ",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 8,
+                  "kind": "small-note",
+                  "form": "と云可ナランカ",
+                  "position": "left",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "「努力メ」待查；並保留外來片假名"
+                }
+              ]
+            },
+            {
+              "id": "L12",
+              "kind": "kana-body",
+              "text": "夕納涼ス是ニ於テ夜分九ツ時劇ク惡寒スルコト一時",
+              "marks": [
+                {
+                  "after": 23,
+                  "kind": "small-note",
+                  "form": "一時間ノ法ヲ",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 23,
+                  "kind": "small-note",
+                  "form": "時",
+                  "position": "left",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "原欄下角破損，小字待查"
+                }
+              ]
+            }
+          ],
+          "observations": [
+            "本面轉入三十五歲男子病例，右首立題，西語音譯假名、年份及病院記事保留。"
+          ]
+        }
+      ],
+      "limitations": [
+        "高風險處置的細節於原欄局部節略。"
+      ]
+    },
+    {
+      "frame": 11,
+      "volume": 1,
+      "image_sha256": "a82ebada13311779ad8df56003080dc4ae0e1372cebb471f2d9d0dfb9749356d",
+      "canvas_id": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00003668/canvas/p11",
+      "status": "image-reviewed",
+      "method": "direct-image-review",
+      "sides": [
+        {
+          "side": "R",
+          "role": "text",
+          "lines": [
+            {
+              "id": "R01",
+              "kind": "kana-body",
+              "text": "ニテ吹テ發勢ス之ニ加ルニ大渴不眠頭痛劇甚ナリ曉七半",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "原「吹」或「攻」；「勢」字待查"
+                }
+              ]
+            },
+            {
+              "id": "R02",
+              "kind": "kana-body",
+              "text": "時續テ惡心シ苦味ノ憶气ヲ發シ而シテ胆汁樣ノ",
+              "marks": [
+                {
+                  "after": 1,
+                  "kind": "small-note",
+                  "form": "皇囘ノ法",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 1,
+                  "kind": "small-note",
+                  "form": "ヲ用ユ",
+                  "position": "left",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "字形及細註待查"
+                }
+              ]
+            },
+            {
+              "id": "R03",
+              "kind": "kana-body",
+              "text": "物ヲ吐出ス是ニ於テ續テ多量ノ大便通テ患者ヲシテ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R04",
+              "kind": "kana-body",
+              "text": "焦心勞慮セシム",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R05",
+              "kind": "kana-body",
+              "text": "二十一日治ヲ医ニ請フ之ヲ治スルニ刺絡シ並茶褐色ノ",
+              "marks": [
+                {
+                  "after": 0,
+                  "kind": "source-circle",
+                  "form": "原刻墨圈",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 10,
+                  "kind": "emphasis",
+                  "form": "廷",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "日期照原寫，不以次頁日期推改"
+                }
+              ]
+            },
+            {
+              "id": "R06",
+              "kind": "kana-body",
+              "text": "薬ト薬草ヲ与ヘ匈上ニ",
+              "marks": [
+                {
+                  "after": 2,
+                  "kind": "emphasis",
+                  "form": "廷",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 2,
+                  "kind": "small-note",
+                  "form": "此薬葢散薬ノ色ヲ云ナルヘシ",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 4,
+                  "kind": "small-note",
+                  "form": "□イチリ",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 4,
+                  "kind": "small-note",
+                  "form": "此蒸煎膏ナルヘシ",
+                  "position": "left",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "右小字模糊"
+                }
+              ]
+            },
+            {
+              "id": "R07",
+              "kind": "kana-body",
+              "text": "糊膏ヲ布上ス其薬草ヲ飲用スルノ後吐ヲ發ス病夫四月",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R08",
+              "kind": "kana-body",
+              "text": "廿三日ニキリニキユムニ來リ治ヲ乞フ之ヲ診スルニ",
+              "marks": [
+                {
+                  "after": 3,
+                  "kind": "small-note",
+                  "form": "病ノ第",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 3,
+                  "kind": "small-note",
+                  "form": "三日",
+                  "position": "left",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 10,
+                  "kind": "small-note",
+                  "form": "名旁見直線",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "地名原聲照錄"
+                }
+              ]
+            },
+            {
+              "id": "R09",
+              "kind": "kana-body",
+              "text": "頭痛額尤痛ミ顏萎衰シ兩頬赤色眼火ノ閃ニ似タルヲ",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "「衰」疑「黃」"
+                }
+              ]
+            },
+            {
+              "id": "R10",
+              "kind": "kana-body",
+              "text": "見ル內膜赤腫而シテ目ヲ旋轉スルヲ常ノ異ナルコトナシ呼吸",
+              "marks": [
+                {
+                  "after": 13,
+                  "kind": "small-note",
+                  "form": "ツカフ",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "R11",
+              "kind": "kana-body",
+              "text": "スル每ニ奥鼻少シク搖動シ唇乾燥舌上潤沢ニシテ茶褐色",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "「奥鼻」待查"
+                }
+              ]
+            },
+            {
+              "id": "R12",
+              "kind": "kana-body",
+              "text": "ノ粘苔アツテ味苦ク食慾ヲ失シ大渴シ頸ノ靜脉盈脹シ",
+              "marks": [],
+              "uncertainties": []
+            }
+          ],
+          "observations": [
+            "前病例銜接下一男子病例，畫線與圈框標示原來注記。病日、異名及觀察都在原來欄位。"
+          ]
+        },
+        {
+          "side": "L",
+          "role": "text",
+          "lines": [
+            {
+              "id": "L01",
+              "kind": "kana-body",
+              "text": "頸動脉鼓動スルコト強ク胸微痛ヲ苦ム或ハ深ク吸气シ且",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L02",
+              "kind": "kana-body",
+              "text": "右側ヲ下ニシテ臥スレハ其痛增劇シ常ニ呼吸短促ニシテ調",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L03",
+              "kind": "kana-body",
+              "text": "ハス呼吸ニ不利不順アルヲ云匈ノ左側ニテ息ス匈中狹窄呼",
+              "marks": [
+                {
+                  "after": 2,
+                  "kind": "source-stop",
+                  "form": "墨斜點",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 13,
+                  "kind": "small-note",
+                  "form": "小字短釋",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "L04",
+              "kind": "kana-body",
+              "text": "吸促迫ナリ咳嗽スルニ因テ數匈中ヲ窒塞セラル其咳初",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "第二分句首「數」待查"
+                }
+              ]
+            },
+            {
+              "id": "L05",
+              "kind": "kana-body",
+              "text": "ヨリ膿樣ニシテ血線ヲ帶ヒタル痰ヲ多ク喀出ス其痰ハ以前",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L06",
+              "kind": "kana-body",
+              "text": "ヨリ患ル所ノ肺臓ノ患ヲ見ハスナリ",
+              "marks": [
+                {
+                  "after": 16,
+                  "kind": "source-stop",
+                  "form": "墨圈",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "L07",
+              "kind": "kana-body",
+              "text": "腹軟クシテ痛ナシ然レ𪜈時トメハコロイスノ辺ニ当テ痛アリ大便",
+              "marks": [
+                {
+                  "after": 19,
+                  "kind": "small-note",
+                  "form": "外來語旁直線",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "「時トメハ」待查"
+                }
+              ]
+            },
+            {
+              "id": "L08",
+              "kind": "kana-body",
+              "text": "水浮スルコト多ク病人之カ爲ニ衰弱ヲ作ス小便少クシテ赤",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L09",
+              "kind": "kana-body",
+              "text": "濁ナリ躰ノ溫度甚シク粘汗出テ以テ肌膚ヲ西被フ脉ノ",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "「西」疑「亦」"
+                }
+              ]
+            },
+            {
+              "id": "L10",
+              "kind": "kana-body",
+              "text": "ゲレーキフシルニョフ數シデドルトリユツクト而サーメンテレツケン",
+              "marks": [
+                {
+                  "after": 10,
+                  "kind": "source-stop",
+                  "form": "墨圈",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 31,
+                  "kind": "source-stop",
+                  "form": "墨圈",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "原音譯露墨；候選不加新譯"
+                }
+              ]
+            },
+            {
+              "id": "L11",
+              "kind": "kana-body",
+              "text": "",
+              "marks": [
+                {
+                  "after": 0,
+                  "kind": "emphasis",
+                  "form": "廷",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 0,
+                  "kind": "small-note",
+                  "form": "引シムル狀樣ニシテ小然レ𪜈ハル。緊",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "注內「小」及下一語待查"
+                }
+              ]
+            },
+            {
+              "id": "L12",
+              "kind": "kana-body",
+              "text": "治法刺絡〔略錄〕匈上緩和糊膏",
+              "marks": [
+                {
+                  "after": 2,
+                  "kind": "emphasis",
+                  "form": "治法下方圈線",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": [],
+              "restricted": {
+                "offset": 4,
+                "marker": "〔略錄〕",
+                "reason": "歷史材料的操作細節局部節略"
+              }
+            }
+          ],
+          "observations": [
+            "本葉兼見病例病程和釋語，片假名是原主文的一部分。末治法欄針刺具體量已局部省錄。"
+          ]
+        }
+      ],
+      "limitations": [
+        "高風險處置的細節於原欄局部節略。"
+      ]
+    },
+    {
+      "frame": 12,
+      "volume": 1,
+      "image_sha256": "5e2fe5a2b2785e5934fb2a2880afa187a022481abb6758cb44df5522ceaf6dac",
+      "canvas_id": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00003668/canvas/p12",
+      "status": "image-reviewed",
+      "method": "direct-image-review",
+      "sides": [
+        {
+          "side": "R",
+          "role": "text",
+          "lines": [
+            {
+              "id": "R01",
+              "kind": "kana-body",
+              "text": "常飲サーレツプ煎汁",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R02",
+              "kind": "kana-body",
+              "text": "內用",
+              "marks": [
+                {
+                  "after": 0,
+                  "kind": "marginal-note",
+                  "form": "再考",
+                  "position": "above",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "R03",
+              "kind": "kana-body",
+              "text": "廿四日刺絡後瞬目ノ間ニ輕快ヲ覺フ血ハ甚タ厚",
+              "marks": [
+                {
+                  "after": 0,
+                  "kind": "source-circle",
+                  "form": "原刻墨圈",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 3,
+                  "kind": "small-note",
+                  "form": "病ノ四日",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "R04",
+              "kind": "kana-body",
+              "text": "キ嫩衝膜ヲ覆フ終夜安眠シ頭痛猶未退カス面色赤ク渴",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R05",
+              "kind": "kana-body",
+              "text": "增シ食欲ナク粘液滿口ニ舌上共ニ充盈シ苦味甚シカラス",
+              "marks": [
+                {
+                  "after": 11,
+                  "kind": "emphasis",
+                  "form": "廷",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "R06",
+              "kind": "kana-body",
+              "text": "匈痛少クシテ呼吸易ニタリ深ク吸スルモ亦障碍ナシ咳ハ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R07",
+              "kind": "kana-body",
+              "text": "微ナレ𪜈多分ノ膿狀ノ痰ヲ吐ス腹部軟ニシテ疼マス昨日患タル",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "「患」下可為「タル」"
+                }
+              ]
+            },
+            {
+              "id": "R08",
+              "kind": "kana-body",
+              "text": "所ノコロイズ疾ハ多ク減テス体ノ溫度尚甚シク肌膚軟",
+              "marks": [
+                {
+                  "after": 6,
+                  "kind": "small-note",
+                  "form": "外來語旁直線",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "R09",
+              "kind": "kana-body",
+              "text": "ニシテ汗ス小便少クメ透明赤色不大便二日脉ゲレーキフヲルシス",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "「メ」作「而」省形候選，音語末字待查"
+                }
+              ]
+            },
+            {
+              "id": "R10",
+              "kind": "kana-body",
+              "text": "昨日ヨリハフレイ疾今日實大ニシテ軟",
+              "marks": [
+                {
+                  "after": 8,
+                  "kind": "small-note",
+                  "form": "外來語旁直線",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "R11",
+              "kind": "kana-body",
+              "text": "治法依前方",
+              "marks": [
+                {
+                  "after": 2,
+                  "kind": "emphasis",
+                  "form": "治法下方圈線",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "R12",
+              "kind": "kana-body",
+              "text": "今夕咳嗽匈ノ壓迫症ノ增シ脉疾緊並劇シ是ニ由テ又刺",
+              "marks": [],
+              "uncertainties": []
+            }
+          ],
+          "observations": [
+            "頁右上眉「再考」。按前後欄讀治驗，外來詞旁以原墨直線為記，部位病候仍按原文。"
+          ]
+        },
+        {
+          "side": "L",
+          "role": "text",
+          "lines": [
+            {
+              "id": "L01",
+              "kind": "kana-body",
+              "text": "絡浮血スルコト〔略錄〕兼灌腸法ヲ施ス",
+              "marks": [],
+              "uncertainties": [],
+              "restricted": {
+                "offset": 7,
+                "marker": "〔略錄〕",
+                "reason": "歷史材料的操作細節局部節略"
+              }
+            },
+            {
+              "id": "L02",
+              "kind": "kana-body",
+              "text": "廿五日寢テ夢中ニ驚愕シ猶少シク頭痛アリ胸疼",
+              "marks": [
+                {
+                  "after": 0,
+                  "kind": "source-circle",
+                  "form": "原刻墨圈",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 3,
+                  "kind": "small-note",
+                  "form": "病ノ五日",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "L03",
+              "kind": "kana-body",
+              "text": "減シ但咳スル時痛ミアリ痰ハ昨日ヨリ其量少シクシテ多",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "欄末「多」接下"
+                }
+              ]
+            },
+            {
+              "id": "L04",
+              "kind": "kana-body",
+              "text": "クハ膿樣ニナリ体ノ熱溫ハ大抵自然ノ度ノ如シ大便スルコト二行",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L05",
+              "kind": "kana-body",
+              "text": "小便赤色甚シク而シテ少ナシ脉ハゲレーキフシルニヲフ少シク痰昨日",
+              "marks": [
+                {
+                  "after": 7,
+                  "kind": "emphasis",
+                  "form": "廷",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 7,
+                  "kind": "small-note",
+                  "form": "小便赤キコトハ湯煎ノ昇ルカ如シト云原局ニ云々",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 25,
+                  "kind": "source-stop",
+                  "form": "墨圈",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "L06",
+              "kind": "kana-body",
+              "text": "",
+              "marks": [
+                {
+                  "after": 0,
+                  "kind": "small-note",
+                  "form": "是赤色ヲ形容スルノ語",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "原書細墨注，與上欄併見，未接為主文"
+                }
+              ]
+            },
+            {
+              "id": "L07",
+              "kind": "kana-body",
+              "text": "ヨリハ多クフレイニシテ軟",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L08",
+              "kind": "kana-body",
+              "text": "治法",
+              "marks": [
+                {
+                  "after": 2,
+                  "kind": "emphasis",
+                  "form": "治法下方圈線",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "L09",
+              "kind": "kana-body",
+              "text": "今夕水浮ス其余前日ニ異ナルコトナシ是故ニ後方ノ散蓄ヲ与フ",
+              "marks": [
+                {
+                  "after": 0,
+                  "kind": "marginal-note",
+                  "form": "考再",
+                  "position": "above",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 0,
+                  "kind": "marginal-note",
+                  "form": "再考",
+                  "position": "above",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "「散蓄」疑「散香」"
+                }
+              ]
+            },
+            {
+              "id": "L10",
+              "kind": "kana-body",
+              "text": "",
+              "marks": [
+                {
+                  "after": 0,
+                  "kind": "small-note",
+                  "form": "一",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "欄中短平線，或重文"
+                }
+              ]
+            },
+            {
+              "id": "L11",
+              "kind": "kana-body",
+              "text": "每時半〔略錄〕一粘シ腹シ白芥子ノ糊膏ヲ排膓發ス",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "「一粘」「排膓」待查；急性病程含處置位置與次第，局部省錄"
+                }
+              ],
+              "restricted": {
+                "offset": 3,
+                "marker": "〔略錄〕",
+                "reason": "歷史材料的操作細節局部節略"
+              }
+            }
+          ],
+          "observations": [
+            "左上見兩條墨記「考再」「再考」，並與正文分開。末欄多近書邊；細注與磨損疑字保留。"
+          ]
+        }
+      ],
+      "limitations": [
+        "高風險處置的細節於原欄局部節略。"
+      ]
+    },
+    {
+      "frame": 13,
+      "volume": 1,
+      "image_sha256": "2f8417a9cc407325cf34c70957013cb2c6579ace59ecc02d1a33a01f77b120ab",
+      "canvas_id": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00003668/canvas/p13",
+      "status": "image-reviewed",
+      "method": "direct-image-review",
+      "sides": [
+        {
+          "side": "R",
+          "role": "body",
+          "lines": [
+            {
+              "id": "R01",
+              "kind": "kana-body",
+              "text": "廿六日病ノ六日前夜能寐今朝頭疼食欲出テ舌苔ナク渇少ク",
+              "marks": [
+                {
+                  "after": 0,
+                  "kind": "source-circle",
+                  "form": "原寫空心大圈",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "R02",
+              "kind": "kana-body",
+              "text": "胸ニ於テ又劇シキ疼アリ然レ共呼吸ハ易々然トシテ深ク",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R03",
+              "kind": "kana-body",
+              "text": "吸スルヲ得ル咳スルヲ稀ニ痰ヲ喀スルヲ少シテ且安易",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R04",
+              "kind": "kana-body",
+              "text": "大便一行小便濁脈ハ甚痩ナラス軟ニシテ実適宜ニ力アリ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R05",
+              "kind": "heading",
+              "text": "治法",
+              "marks": [
+                {
+                  "after": 0,
+                  "kind": "small-note",
+                  "form": "再考",
+                  "position": "above",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "R06",
+              "kind": "kana-body",
+              "text": "〔略錄〕",
+              "marks": [],
+              "uncertainties": [],
+              "restricted": {
+                "offset": 0,
+                "marker": "〔略錄〕",
+                "reason": "歷史材料的操作細節局部節略"
+              }
+            },
+            {
+              "id": "R07",
+              "kind": "kana-body",
+              "text": "廿七日病ノ七日前夜甚シキ咳嗽ニ由テ安カラズ頭疼退キ食",
+              "marks": [
+                {
+                  "after": 0,
+                  "kind": "source-circle",
+                  "form": "原寫空心大圈",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "R08",
+              "kind": "kana-body",
+              "text": "味常ノ如ク食欲増シ渇減ス舌上少ク苔アリ呼吸昨日ヨリ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R09",
+              "kind": "kana-body",
+              "text": "モ益シ易シ咳嗽又復増劇シ咳嗽甚シキ時ハ胸疼モ亦増",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R10",
+              "kind": "kana-body",
+              "text": "ラス而メ痰ヲ喀スルヲ多シ其痰小キ顆粒ヲ結成メ且膿",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R11",
+              "kind": "kana-body",
+              "text": "様ナリ小便多量ニ通テ稍赤色ナリ脈ハゲレーキフヲルミフ實",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R12",
+              "kind": "kana-body",
+              "text": "ニシテ軟",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "第十、十一欄銜接及片假名音譯待核。"
+                }
+              ]
+            }
+          ],
+          "observations": [
+            "同一病例二十六、二十七日。頁眉「再考」。"
+          ]
+        },
+        {
+          "side": "L",
+          "role": "body",
+          "lines": [
+            {
+              "id": "L01",
+              "kind": "kana-body",
+              "text": "治法前方ニ依ル",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L02",
+              "kind": "kana-body",
+              "text": "廿八日病ノ八日前夜穏ナリ舌苔アリ呼吸多クハ毎ニ一",
+              "marks": [
+                {
+                  "after": 0,
+                  "kind": "source-circle",
+                  "form": "原寫空心大圈",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "L03",
+              "kind": "kana-body",
+              "text": "胸疼モ亦微ナリ咳嗽減少シ痰粘ニシテ且ツ多ク体ノ温度適",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L04",
+              "kind": "kana-body",
+              "text": "宜ナリ小便粘稠又涅滓アリ大便順通脈少ク痩而強ナラス",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L05",
+              "kind": "kana-body",
+              "text": "而熱候ヲ見ハサズ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L06",
+              "kind": "kana-body",
+              "text": "廿九日病ノ九日昨日ヨリハ今日ハ又佳境ニ向フ昨夜熟眠",
+              "marks": [
+                {
+                  "after": 0,
+                  "kind": "source-circle",
+                  "form": "原寫空心大圈",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "L07",
+              "kind": "kana-body",
+              "text": "シ咳嗽少ク食慾増出テ舌上些少ノ苔アリ咳嗽力ラナクメ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L08",
+              "kind": "kana-body",
+              "text": "多ノ痰ヲ喀出ス小水中稍粘稠ノ涅滓アリ大便一行",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L09",
+              "kind": "kana-body",
+              "text": "脈ナチュールレーキメイミラヒュルミフニシテ緩",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "音譯於欄末。上方另有咳嗽小字。"
+                }
+              ]
+            },
+            {
+              "id": "L10",
+              "kind": "kana-body",
+              "text": "治法〔略錄〕",
+              "marks": [],
+              "uncertainties": [],
+              "restricted": {
+                "offset": 2,
+                "marker": "〔略錄〕",
+                "reason": "歷史材料的操作細節局部節略"
+              }
+            },
+            {
+              "id": "L11",
+              "kind": "heading",
+              "text": "用法同",
+              "marks": [
+                {
+                  "after": 3,
+                  "kind": "kana",
+                  "form": "ク",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "L12",
+              "kind": "kana-body",
+              "text": "晦日病ノ十日前夜熟眠今暁咳嗽再発ス痰少ク血絲ヲ",
+              "marks": [
+                {
+                  "after": 0,
+                  "kind": "source-circle",
+                  "form": "原寫空心大圈",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            }
+          ],
+          "observations": [
+            "同病例二十八、二十九日及晦日。"
+          ]
+        }
+      ],
+      "limitations": []
+    },
+    {
+      "frame": 14,
+      "volume": 1,
+      "image_sha256": "2dcc9ab568e28deb45265a5fb70e00aeaf2204e439ef020d94da773df2007455",
+      "canvas_id": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00003668/canvas/p14",
+      "status": "image-reviewed",
+      "method": "direct-image-review",
+      "sides": [
+        {
+          "side": "R",
+          "role": "body",
+          "lines": [
+            {
+              "id": "R01",
+              "kind": "kana-body",
+              "text": "帶ヒ少シ呼吸安シテ胸疼セズ小便濃シテ玫瑰花色悪ケレ𪜈",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R02",
+              "kind": "kana-body",
+              "text": "ノ涅滓アリ大便スルヲ二行脈ハ前日ノ如シ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R03",
+              "kind": "kana-body",
+              "text": "治法〔略錄〕",
+              "marks": [],
+              "uncertainties": [],
+              "restricted": {
+                "offset": 2,
+                "marker": "〔略錄〕",
+                "reason": "歷史材料的操作細節局部節略"
+              }
+            },
+            {
+              "id": "R04",
+              "kind": "kana-body",
+              "text": "五月朔日病ノ十一日病人佳ナリ終夜少ク咳嗽今日食欲又",
+              "marks": [
+                {
+                  "after": 0,
+                  "kind": "source-circle",
+                  "form": "原寫空心大圈",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "R05",
+              "kind": "kana-body",
+              "text": "増シ咳嗽減シ胸疼退テ呼吸安シ又咳嗽少ク痰ノ量モ亦",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R06",
+              "kind": "kana-body",
+              "text": "減ス小便量赤色玫瑰花色ノ涅滓アリ脈緩ニシテ少クサーメ",
+              "marks": [
+                {
+                  "after": 0,
+                  "kind": "small-note",
+                  "form": "咳嗽再出ス少許以前ヨリ浮ナラス蓋痰ノ量ヲスシガ為メカ",
+                  "position": "above",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "R07",
+              "kind": "kana-body",
+              "text": "ンノテレツケンス",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R08",
+              "kind": "kana-body",
+              "text": "治法〔略錄〕",
+              "marks": [],
+              "uncertainties": [],
+              "restricted": {
+                "offset": 2,
+                "marker": "〔略錄〕",
+                "reason": "歷史材料的操作細節局部節略"
+              }
+            },
+            {
+              "id": "R09",
+              "kind": "kana-body",
+              "text": "常飲〔略錄〕",
+              "marks": [],
+              "uncertainties": [],
+              "restricted": {
+                "offset": 2,
+                "marker": "〔略錄〕",
+                "reason": "歷史材料的操作細節局部節略"
+              }
+            },
+            {
+              "id": "R10",
+              "kind": "kana-body",
+              "text": "二日病ノ十二日胸ノ窒塞スルガ為メニ前夜易ク寐ズ強ク",
+              "marks": [
+                {
+                  "after": 0,
+                  "kind": "source-circle",
+                  "form": "原寫空心大圈",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "R11",
+              "kind": "kana-body",
+              "text": "咳嗽シ煩悶シ小便少ク黄色ニシテ涅滓多シ今朝大便通シ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R12",
+              "kind": "kana-body",
+              "text": "脈少ク緊サーメンテレツケンス",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "脈診音譯片假名待核。"
+                }
+              ]
+            }
+          ],
+          "observations": [
+            "承前晦日，續五月朔日與二日。眉批自右向左四小欄。"
+          ]
+        },
+        {
+          "side": "L",
+          "role": "body",
+          "lines": [
+            {
+              "id": "L01",
+              "kind": "kana-body",
+              "text": "治法前方ニ次ノ散ヲ兼テ投ス",
+              "marks": [
+                {
+                  "after": 0,
+                  "kind": "small-note",
+                  "form": "再考",
+                  "position": "above",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "L02",
+              "kind": "kana-body",
+              "text": "内用〔略錄〕",
+              "marks": [],
+              "uncertainties": [],
+              "restricted": {
+                "offset": 2,
+                "marker": "〔略錄〕",
+                "reason": "歷史材料的操作細節局部節略"
+              }
+            },
+            {
+              "id": "L03",
+              "kind": "kana-body",
+              "text": "〔略錄〕",
+              "marks": [],
+              "uncertainties": [],
+              "restricted": {
+                "offset": 0,
+                "marker": "〔略錄〕",
+                "reason": "歷史材料的操作細節局部節略"
+              }
+            },
+            {
+              "id": "L04",
+              "kind": "kana-body",
+              "text": "三日病ノ十三日胸中煩悶滅シ舌上再ヒ白苔ヲ蒙フ",
+              "marks": [
+                {
+                  "after": 0,
+                  "kind": "source-circle",
+                  "form": "原寫空心大圈",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "L05",
+              "kind": "kana-body",
+              "text": "少シ食味良ナリ呼吸シ易ク深ク吸スルモ胸疼ヲ作スヲ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L06",
+              "kind": "kana-body",
+              "text": "ナシ小便黄色ニシテ涅滓ナシ今朝大便通スルヲ一行脈強少シ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L07",
+              "kind": "kana-body",
+              "text": "緊ニシテ數ナラス",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L08",
+              "kind": "kana-body",
+              "text": "四日五日胸部ノ緊張滅シ多量ノ粘痰ヲ喀出ス此日",
+              "marks": [
+                {
+                  "after": 0,
+                  "kind": "source-circle",
+                  "form": "原寫空心大圈",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "L09",
+              "kind": "kana-body",
+              "text": "〔略錄〕",
+              "marks": [],
+              "uncertainties": [],
+              "restricted": {
+                "offset": 0,
+                "marker": "〔略錄〕",
+                "reason": "歷史材料的操作細節局部節略"
+              }
+            },
+            {
+              "id": "L10",
+              "kind": "kana-body",
+              "text": "六月七日八日多量ノ汗悪色ノ粘液ヲ排泄シ小便黄色ニ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L11",
+              "kind": "kana-body",
+              "text": "シテ通スルヲ多量前ノ散藥ノ外ニ次方ヲ与フ",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "日次原字近六，月形待核。"
+                }
+              ]
+            }
+          ],
+          "observations": [
+            "續五月三日起的日誌。左上有「再考」。"
+          ]
+        }
+      ],
+      "limitations": []
+    },
+    {
+      "frame": 15,
+      "volume": 1,
+      "image_sha256": "8a9d5f395a473485fcc14232c0b23218323070cba4106aa1711e636ab2eff4df",
+      "canvas_id": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00003668/canvas/p15",
+      "status": "image-reviewed",
+      "method": "direct-image-review",
+      "sides": [
+        {
+          "side": "R",
+          "role": "body",
+          "lines": [
+            {
+              "id": "R01",
+              "kind": "kana-body",
+              "text": "九日病ノ十九日病者佳シ胸中煩悶全消散スレモ歩行スル時",
+              "marks": [
+                {
+                  "after": 0,
+                  "kind": "source-circle",
+                  "form": "原寫空心大圈",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "R02",
+              "kind": "kana-body",
+              "text": "或ハ咳嗽ス今日ハ唯左ノ方ノミヲ与フ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R03",
+              "kind": "kana-body",
+              "text": "治法〔略錄〕",
+              "marks": [],
+              "uncertainties": [],
+              "restricted": {
+                "offset": 2,
+                "marker": "〔略錄〕",
+                "reason": "歷史材料的操作細節局部節略"
+              }
+            },
+            {
+              "id": "R04",
+              "kind": "kana-body",
+              "text": "十日ヨリ廿一日ニ至ル咳嗽甚稀ニナリ外気ニ馴レ且ツ運",
+              "marks": [
+                {
+                  "after": 0,
+                  "kind": "source-circle",
+                  "form": "原寫空心大圈",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "R05",
+              "kind": "kana-body",
+              "text": "動ヲ促サンガ為メニ園庭ニ逍遙スルヲ佳ナリトス食欲出テ大",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R06",
+              "kind": "kana-body",
+              "text": "便日々通シ脈平ニ復シテ適宜ニ力アリ左右側臥スルヲ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R07",
+              "kind": "kana-body",
+              "text": "得ル深ク吸スルモ胸疼ヲ覚ヱズ五月廿二日畢",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R08",
+              "kind": "credit",
+              "text": "肥前伏勢大石良英譯譚",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "第二地名筆勢近勢，末字疑譚。"
+                }
+              ]
+            },
+            {
+              "id": "R09",
+              "kind": "credit",
+              "text": "周防徳山遠藤玄暫修記",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "玄下之字亦疑普。"
+                }
+              ]
+            },
+            {
+              "id": "R10",
+              "kind": "colophon",
+              "text": "一回校雖未定稿",
+              "marks": [],
+              "uncertainties": []
+            }
+          ],
+          "observations": [
+            "胸部病例結束，下方另起譯者、修記署名及「未定稿」。"
+          ]
+        },
+        {
+          "side": "L",
+          "role": "blank",
+          "lines": [],
+          "observations": [
+            "原行格下無正文。細筆形淡痕為反面透出，沒有重複輸入。"
+          ]
+        }
+      ],
+      "limitations": []
+    },
+    {
+      "frame": 16,
+      "volume": 1,
+      "image_sha256": "a4c080c4de157fdf936f6940735eeb62b363ed1fd92f5e9049a88edb46bca7b3",
+      "canvas_id": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00003668/canvas/p16",
+      "status": "image-reviewed",
+      "method": "direct-image-review",
+      "sides": [
+        {
+          "side": "F",
+          "role": "back-cover",
+          "lines": [
+            {
+              "id": "F01",
+              "kind": "stamp",
+              "text": "□",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": 0,
+                  "reason": "原圖缺損或草體筆畫未定"
+                },
+                {
+                  "after": null,
+                  "reason": "封底內格近中央上下兩小方朱印，印文待辨。"
+                }
+              ]
+            }
+          ],
+          "observations": [
+            "封底格線與朱印，無正文。"
+          ]
+        }
+      ],
+      "limitations": []
+    }
+  ],
+  "iiif": "https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00003668/manifest.json"
+}

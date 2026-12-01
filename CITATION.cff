@@ -1,0 +1,45 @@
+{
+  "cff-version": "1.2.0",
+  "message": "Cite the archived release and identify the source canvas and column.",
+  "type": "dataset",
+  "title": "西醫毘私格弗先生治驗四條（京都大學藏本）轉錄 / Seii Bisukofu sensei chiken shijō [Four Case Histories of Dr. Bisukofu]: Transcription",
+  "authors": [
+    {
+      "family-names": "Chu",
+      "given-names": "Chen-Yu",
+      "orcid": "https://orcid.org/0009-0003-9738-6914"
+    }
+  ],
+  "version": "0.1.0",
+  "date-released": "2026-12-02",
+  "repository-code": "https://github.com/poplolioi11/bisukofu-four-case-histories-kyoto-rb00003668",
+  "url": "https://github.com/poplolioi11/bisukofu-four-case-histories-kyoto-rb00003668",
+  "license": "CC-BY-4.0",
+  "keywords": [
+    "醫學史",
+    "History of Medicine",
+    "日本醫學史",
+    "History of Japanese Medicine",
+    "醫案",
+    "Medical Case Histories",
+    "醫學翻譯",
+    "Medical Translation",
+    "西洋醫學",
+    "Western Medicine",
+    "病例紀錄",
+    "Case Records",
+    "醫學手稿",
+    "Medical Manuscripts",
+    "片假名",
+    "Katakana",
+    "肺部症候",
+    "Respiratory Symptoms",
+    "西醫毘私格弗先生治驗四條",
+    "Seii Bisukofu sensei chiken shijō",
+    "大石良英",
+    "Bisukofu",
+    "日本西洋醫學史",
+    "Western Medicine in Japan"
+  ],
+  "doi": "10.5281/zenodo.24733444"
+}
